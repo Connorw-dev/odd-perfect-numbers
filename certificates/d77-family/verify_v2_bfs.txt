@@ -1,0 +1,13 @@
+vertices 83602, max 998491973456989919238899, non-primes 0
+edges 301880, bad edges 0
+reachable from roots: 83602 of 83602
+E = 76; A(none) = 1.91969254666; A_min = 1.91740972592 at x = 29
+plain search over 41743 placements: mismatches 0
+free prime 3: in S -> 2.876114589 => EXCLUDED
+free prime 5: in S -> 2.396762157, = p -> 2.303631056 => EXCLUDED
+free prime 13: in S -> 2.07719387, = p -> 2.067361204 => EXCLUDED
+free prime 17: in S -> 2.037247834, = p -> 2.032615638 => EXCLUDED
+free prime 19: in S -> 2.023932488 => EXCLUDED
+free prime 31: in S -> 1.981323383 => not excluded
+certificate structure: OK
+exit 0

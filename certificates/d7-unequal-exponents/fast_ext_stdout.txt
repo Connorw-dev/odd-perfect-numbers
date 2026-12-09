@@ -1,0 +1,63 @@
+certificate ok: 53202 vertices, 127103 edges, all vertices prime 2.2 s
+weights for 1005 primes below 60000 3.8 s
+   forced abundancy (7 and all forced primes with exponent 6, times (x+1)/x): p outside the graph 1.4891060257252962  minimum over placements [1.4873352411441165, 29]
+class p = 1 mod 4 : placements 26589  K = [51911, 661109]  Omega(N) >= [431677, 661109]  log10 N >= [3618185.777366, 661109]
+    29 11766 [11485, 661109]
+    43 7795 [7611, 661109]
+    71 4598 [4476, 661109]
+    113 2963 [2884, 661109]
+    127 2611 [2543, 661109]
+    197 1633 [1596, 661109]
+    211 1596 [1554, 661109]
+    239 1309 [1281, 39089]
+    281 1194 [1161, 661109]
+    337 900 [877, 661109]
+    379 825 [803, 661109]
+    421 754 [734, 661109]
+    449 727 [709, 661109]
+    463 683 [669, 39089]
+    491 633 [608, 661109]
+    547 606 [592, 713357]
+    E_l >= 1 for every prime l = 1 mod 7 below 47419 ; count below 60000 : 1003
+    E_l >= 6 for every prime l = 1 mod 7 below 21757 ; count below 60000 : 789
+    E_l >= 7 for every prime l = 1 mod 7 below 21757 ; count below 60000 : 706
+    E_l >= 20 for every prime l = 1 mod 7 below 10613 ; count below 60000 : 302
+    E_l >= 48 for every prime l = 1 mod 7 below 5923 ; count below 60000 : 134
+    E_l >= 49 for every prime l = 1 mod 7 below 4831 ; count below 60000 : 131
+    E_l >= 342 for every prime l = 1 mod 7 below 953 ; count below 60000 : 26
+    E_l >= 343 for every prime l = 1 mod 7 below 883 ; count below 60000 : 25
+    E_l >= 2400 for every prime l = 1 mod 7 below 197 ; count below 60000 : 5
+    E_l >= 2401 for every prime l = 1 mod 7 below 197 ; count below 60000 : 5
+    E_l >= 16806 for every prime l = 1 mod 7 below 29 ; count below 60000 : 0
+    E_l >= 16807 for every prime l = 1 mod 7 below 29 ; count below 60000 : 0
+   forced abundancy (7 and all forced primes with exponent 6, times (x+1)/x): p outside the graph 1.4891060257252962  minimum over placements [1.4885737247870572, 11334373]
+class p = 1 mod 12 : placements 13168  K = [51929, 11334373]  Omega(N) >= [431827, 11334373]  log10 N >= [3619490.309082, 11334373]
+    29 11766 [11487, 11334373]
+    43 7795 [7615, 11334373]
+    71 4598 [4476, 11334373]
+    113 2963 [2884, 11334373]
+    127 2611 [2545, 11334373]
+    197 1633 [1596, 11334373]
+    211 1596 [1555, 11334373]
+    239 1309 [1282, 21119953]
+    281 1194 [1161, 11334373]
+    337 900 [879, 11334373]
+    379 825 [804, 11334373]
+    421 754 [734, 11334373]
+    449 727 [709, 11334373]
+    463 683 [670, 11334373]
+    491 633 [610, 11334373]
+    547 606 [592, 3923977]
+    E_l >= 1 for every prime l = 1 mod 7 below 47419 ; count below 60000 : 1003
+    E_l >= 6 for every prime l = 1 mod 7 below 21757 ; count below 60000 : 790
+    E_l >= 7 for every prime l = 1 mod 7 below 21757 ; count below 60000 : 706
+    E_l >= 20 for every prime l = 1 mod 7 below 10613 ; count below 60000 : 303
+    E_l >= 48 for every prime l = 1 mod 7 below 5923 ; count below 60000 : 135
+    E_l >= 49 for every prime l = 1 mod 7 below 5923 ; count below 60000 : 132
+    E_l >= 342 for every prime l = 1 mod 7 below 953 ; count below 60000 : 26
+    E_l >= 343 for every prime l = 1 mod 7 below 883 ; count below 60000 : 25
+    E_l >= 2400 for every prime l = 1 mod 7 below 197 ; count below 60000 : 5
+    E_l >= 2401 for every prime l = 1 mod 7 below 197 ; count below 60000 : 5
+    E_l >= 16806 for every prime l = 1 mod 7 below 29 ; count below 60000 : 0
+    E_l >= 16807 for every prime l = 1 mod 7 below 29 ; count below 60000 : 0
+written d7/fast_ext_out.json 32.1 s

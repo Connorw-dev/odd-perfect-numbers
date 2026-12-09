@@ -1,0 +1,1 @@
+{"kind": "prime-r deep-kill certificate", "mode": "root", "r": 11, "beta": 5, "roots": [11], "B0": 50000, "yamada_bound": 92, "results": {"status": "closed", "count": 11, "vertices": 12, "flagged": {}, "expanded": 5, "seconds": 0}, "adj": {"11": [15797, 1806113], "23": [3937230404603], "463": [23, 5479, 1546150189, 211677855071], "5479": [1277, 18701], "15797": [463, 116880853]}}

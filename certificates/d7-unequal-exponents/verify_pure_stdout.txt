@@ -1,0 +1,9 @@
+base graph ok: 16341 vertices 0.4 s
+(1) ok: E_7 = 15998 ; all 261 tower primes have E_l >= 7^(J_l-1) 37.8 s
+(2) ok: 398 tower edges 59.6 s
+(3) ok: 7295 level-1 edges; extended graph has 20009 vertices; 783 primality proofs by PARI 61.4 s
+reachable from 7: 20009
+(4) placements: 9999  U (p outside graph) = 20324  min U = (19998, 50036813)  min U with p = 1 mod 12: (20001, 58397945963869) 137.6 s
+RESULT: pure case  e_7 >= 19998 ;  k_7 >= 6 is PROVED
+
+STDERR:

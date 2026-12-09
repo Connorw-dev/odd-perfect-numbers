@@ -1,0 +1,45 @@
+beta=38 certificate OK: 92 forced primes (= 3 mod 4), 77 distinct primes = 1 (mod 7) forced into S > 76 allowed. Primality: {'MR13': 92}
+family s=11 OK: 2223 proven primes, 5044 edges, K_11 = 1994 (worst special prime 56893). Primality: {'MR13': 2223}
+family s=13 OK: 905 proven primes, 1762 edges, K_13 = 830 (worst special prime 2393). Primality: {'MR13': 905}
+family s=17 OK: 291 proven primes, 521 edges, K_17 = 243 (worst special prime 1879495234129). Primality: {'MR13': 291}
+family s=7 OK: 16341 proven primes, 35566 edges, K_7 = 15998 (worst special prime 50036813). Primality: {'MR13': 16341}
+g=247 OK: 551 proven primes; every placement of p closed (smallest margin 29). Primality: {'MR13': 505, 'PARI': 46}
+g=299 OK: 794 proven primes; every placement of p closed (smallest margin 118). Primality: {'MR13': 740, 'PARI': 54}
+g=323 OK: 1206 proven primes; every placement of p closed (smallest margin 384). Primality: {'MR13': 1184, 'PARI': 22}
+g=361 OK: 613 proven primes; every placement of p closed (smallest margin 347); 2 branch(es) closed with Lemma E. Primality: {'MR13': 511, 'PARI': 102}
+g=377 OK: 807 proven primes; every placement of p closed (smallest margin 36). Primality: {'MR13': 761, 'PARI': 46}
+g=391 OK: 889 proven primes; every placement of p closed (smallest margin 125). Primality: {'MR13': 880, 'PARI': 9}
+g=403 OK: 1013 proven primes; every placement of p closed (smallest margin 106). Primality: {'MR13': 965, 'PARI': 48}
+g=437 OK: 944 proven primes; every placement of p closed (smallest margin 127). Primality: {'MR13': 932, 'PARI': 12}
+g=481 OK: 1066 proven primes; every placement of p closed (smallest margin 49). Primality: {'MR13': 1011, 'PARI': 55}
+g=493 OK: 910 proven primes; every placement of p closed (smallest margin 49). Primality: {'MR13': 904, 'PARI': 6}
+g=527 OK: 2581 proven primes; every placement of p closed (smallest margin 975); 1 branch(es) closed with Lemma E. Primality: {'MR13': 2576, 'PARI': 5}
+g=529 OK: 402 proven primes; every placement of p closed (smallest margin 31). Primality: {'MR13': 401, 'PARI': 1}
+g=533 OK: 1270 proven primes; every placement of p closed (smallest margin 110). Primality: {'MR13': 1211, 'PARI': 59}
+g=551 OK: 1169 proven primes; every placement of p closed (smallest margin 136). Primality: {'MR13': 1161, 'PARI': 8}
+g=559 OK: 1260 proven primes; every placement of p closed (smallest margin 78). Primality: {'MR13': 1206, 'PARI': 54}
+g=589 OK: 1078 proven primes; every placement of p closed (smallest margin 40). Primality: {'MR13': 1070, 'PARI': 8}
+g=611 OK: 1463 proven primes; every placement of p closed (smallest margin 101). Primality: {'MR13': 1413, 'PARI': 50}
+g=629 OK: 1301 proven primes; every placement of p closed (smallest margin 108). Primality: {'MR13': 1296, 'PARI': 5}
+g=667 OK: 1374 proven primes; every placement of p closed (smallest margin 137). Primality: {'MR13': 1372, 'PARI': 2}
+g=689 OK: 1470 proven primes; every placement of p closed (smallest margin 65). Primality: {'MR13': 1421, 'PARI': 49}
+g=697 OK: 1301 proven primes; every placement of p closed (smallest margin 37). Primality: {'MR13': 1296, 'PARI': 5}
+g=703 OK: 1312 proven primes; every placement of p closed (smallest margin 68). Primality: {'MR13': 1305, 'PARI': 7}
+g=713 OK: 1299 proven primes; every placement of p closed (smallest margin 52). Primality: {'MR13': 1298, 'PARI': 1}
+g=731 OK: 1505 proven primes; every placement of p closed (smallest margin 95). Primality: {'MR13': 1499, 'PARI': 6}
+g=767 OK: 1683 proven primes; every placement of p closed (smallest margin 63). Primality: {'MR13': 1629, 'PARI': 54}
+g=779 OK: 2875 proven primes; every placement of p closed (smallest margin 1025); 1 branch(es) closed with Lemma E. Primality: {'MR13': 2866, 'PARI': 9}
+g=793 OK: 1824 proven primes; every placement of p closed (smallest margin 111). Primality: {'MR13': 1767, 'PARI': 57}
+g=799 OK: 1469 proven primes; every placement of p closed (smallest margin 26). Primality: {'MR13': 1463, 'PARI': 6}
+g=817 OK: 1527 proven primes; every placement of p closed (smallest margin 121). Primality: {'MR13': 1519, 'PARI': 8}
+g=841 OK: 542 proven primes; every placement of p closed (smallest margin 61). Primality: {'MR13': 542}
+g=851 OK: 1546 proven primes; every placement of p closed (smallest margin 91). Primality: {'MR13': 1545, 'PARI': 1}
+g=871 OK: 1851 proven primes; every placement of p closed (smallest margin 92). Primality: {'MR13': 1803, 'PARI': 48}
+g=893 OK: 1620 proven primes; every placement of p closed (smallest margin 123). Primality: {'MR13': 1612, 'PARI': 8}
+g=899 OK: 1672 proven primes; every placement of p closed (smallest margin 73). Primality: {'MR13': 1672}
+g=901 OK: 1647 proven primes; every placement of p closed (smallest margin 26). Primality: {'MR13': 1641, 'PARI': 6}
+g=923 OK: 1984 proven primes; every placement of p closed (smallest margin 64). Primality: {'MR13': 1930, 'PARI': 54}
+g=943 OK: 1701 proven primes; every placement of p closed (smallest margin 95). Primality: {'MR13': 1699, 'PARI': 2}
+g=949 OK: 2007 proven primes; every placement of p closed (smallest margin 36). Primality: {'MR13': 1955, 'PARI': 52}
+g=961 OK: 3935 proven primes; every placement of p closed (smallest margin 3261); 1 branch(es) closed with Lemma E. Primality: {'MR13': 3568, 'PARI': 367}
+g=989 OK: 1855 proven primes; every placement of p closed (smallest margin 112). Primality: {'MR13': 1854, 'PARI': 1}

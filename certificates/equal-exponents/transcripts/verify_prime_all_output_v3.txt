@@ -1,0 +1,71 @@
+certificates/prime/prime_101_root_deep.json: mode=root r=101 beta=50 branches=1 smallest T-count=101 at roots [101] (need 101) bound=1.64096 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_103_root_deep.json: mode=root r=103 beta=51 branches=1 smallest T-count=103 at roots [103] (need 103) bound=1.64313 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_107_root_deep.json: mode=root r=107 beta=53 branches=1 smallest T-count=108 at roots [107] (need 107) bound=1.64830 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_109_root_deep.json: mode=root r=109 beta=54 branches=1 smallest T-count=110 at roots [109] (need 109) bound=1.64615 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_113_root_deep.json: mode=root r=113 beta=56 branches=1 smallest T-count=115 at roots [113] (need 113) bound=1.65907 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_11_root_deep.json: mode=root r=11 beta=5 branches=1 smallest T-count=11 at roots [11] (need 11) bound=1.82994 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_127_root_deep.json: mode=root r=127 beta=63 branches=1 smallest T-count=127 at roots [127] (need 127) bound=1.67523 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_131_root_deep.json: mode=root r=131 beta=65 branches=1 smallest T-count=131 at roots [131] (need 131) bound=1.68530 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_137_root_deep.json: mode=root r=137 beta=68 branches=1 smallest T-count=137 at roots [137] (need 137) bound=1.68765 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_139_root_phantom.json: mode=root +phantoms r=139 beta=69 branches=1 smallest T-count=266 at roots [139] (need 139) bound=1.69063 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_13_root_deep.json: mode=root r=13 beta=6 branches=1 smallest T-count=13 at roots [13] (need 13) bound=1.76372 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_149_root_phantom.json: mode=root +phantoms r=149 beta=74 branches=1 smallest T-count=202 at roots [149] (need 149) bound=1.70129 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_151_root_phantom.json: mode=root +phantoms r=151 beta=75 branches=1 smallest T-count=180 at roots [151] (need 151) bound=1.70459 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_157_root_phantom.json: mode=root +phantoms r=157 beta=78 branches=1 smallest T-count=192 at roots [157] (need 157) bound=1.70840 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_163_root_phantom.json: mode=root +phantoms r=163 beta=81 branches=1 smallest T-count=282 at roots [163] (need 163) bound=1.72051 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_167_root_deep.json: mode=root +phantoms r=167 beta=83 branches=1 smallest T-count=168 at roots [167] (need 167) bound=1.71995 (<2) Pratt entries=0 unproved left out=0 -> OK
+   hub budget, 1 hubs [359]: in-class part 1.11968, best 16556 others 1.70480, bound 1.90883 (plain bound 2.21259)
+certificates/prime/prime_179_goodset.json: mode=goodset +phantoms r=179 beta=89 hub=1433 (reach 182 primes, T-count 363, need 179, flagged {}) good=283 rejected=[] not-good below 2778: 117, product 1.44896 x tail 1.52702; abundancy bound 1.90883 vs R = 1.97503; deep-kill bound 1.74208 (<2) -> OK
+certificates/prime/prime_179_zset.json: mode=zset +phantoms r=179 beta=89 hub=1433 (reach 182 primes, T-count 363, need 179, flagged {}) |Z| = 652, class primes below 100000000: 218; candidates excluded below 4999999: 128097 of 346519; left below 1000: [7, 59, 61, 67, 73, 103, 127, 151, 157, 167, 193, 199, 239, 307, 313]...; W bound 1.94250 vs R = 1.97503; deep-kill bound 1.74208 (<2) -> OK
+certificates/prime/prime_17_root_deep.json: mode=root r=17 beta=8 branches=1 smallest T-count=17 at roots [17] (need 17) bound=1.67637 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_181_deep.json: mode=root r=181 beta=90 branches=1 smallest T-count=284 at roots [181] (need 181) bound=1.74122 (<2) Pratt entries=0 unproved left out=7 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_191_root_phantom.json: mode=root +phantoms r=191 beta=95 branches=1 smallest T-count=368 at roots [191] (need 191) bound=1.75475 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_193_root_deep.json: mode=root r=193 beta=96 branches=1 smallest T-count=196 at roots [193] (need 193) bound=1.75704 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_197_root_phantom.json: mode=root +phantoms r=197 beta=98 branches=1 smallest T-count=394 at roots [197] (need 197) bound=1.75679 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_199_root_deep.json: mode=root +phantoms r=199 beta=99 branches=1 smallest T-count=206 at roots [199] (need 199) bound=1.76263 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_19_root_deep.json: mode=root r=19 beta=9 branches=1 smallest T-count=20 at roots [19] (need 19) bound=1.63874 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_211_root_deep.json: mode=root +phantoms r=211 beta=105 branches=1 smallest T-count=214 at roots [211] (need 211) bound=1.77229 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_229_root_deep.json: mode=root +phantoms r=229 beta=114 branches=1 smallest T-count=244 at roots [229] (need 229) bound=1.79271 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_233_root_deep.json: mode=root +phantoms r=233 beta=116 branches=1 smallest T-count=242 at roots [233] (need 233) bound=1.80181 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_239_root_deep.json: mode=root +phantoms r=239 beta=119 branches=1 smallest T-count=245 at roots [239] (need 239) bound=1.80742 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_23_root_deep.json: mode=root r=23 beta=11 branches=1 smallest T-count=24 at roots [23] (need 23) bound=1.66148 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_241_root_deep.json: mode=root +phantoms r=241 beta=120 branches=1 smallest T-count=256 at roots [241] (need 241) bound=1.80594 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_29_root_deep.json: mode=root r=29 beta=14 branches=1 smallest T-count=29 at roots [29] (need 29) bound=1.63252 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_31_root_deep.json: mode=root +phantoms r=31 beta=15 branches=1 smallest T-count=86 at roots [31] (need 31) bound=1.59723 (<2) Pratt entries=4 unproved left out=0 -> OK
+certificates/prime/prime_37_root_deep.json: mode=root r=37 beta=18 branches=1 smallest T-count=38 at roots [37] (need 37) bound=1.60865 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_41_root_deep.json: mode=root r=41 beta=20 branches=1 smallest T-count=43 at roots [41] (need 41) bound=1.60239 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_43_root_deep.json: mode=root r=43 beta=21 branches=1 smallest T-count=46 at roots [43] (need 43) bound=1.60265 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_47_root_deep.json: mode=root r=47 beta=23 branches=1 smallest T-count=48 at roots [47] (need 47) bound=1.59182 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_53_root_deep.json: mode=root r=53 beta=26 branches=1 smallest T-count=54 at roots [53] (need 53) bound=1.59988 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_59_root_deep.json: mode=root r=59 beta=29 branches=1 smallest T-count=60 at roots [59] (need 59) bound=1.59443 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_61_root_deep.json: mode=root r=61 beta=30 branches=1 smallest T-count=61 at roots [61] (need 61) bound=1.59759 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_67_root_deep.json: mode=root r=67 beta=33 branches=1 smallest T-count=68 at roots [67] (need 67) bound=1.60612 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_71_root_deep.json: mode=root r=71 beta=35 branches=1 smallest T-count=71 at roots [71] (need 71) bound=1.60603 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_73_root_deep.json: mode=root r=73 beta=36 branches=1 smallest T-count=74 at roots [73] (need 73) bound=1.61609 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_79_root_deep.json: mode=root r=79 beta=39 branches=1 smallest T-count=79 at roots [79] (need 79) bound=1.61788 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_83_root_deep.json: mode=root r=83 beta=41 branches=1 smallest T-count=83 at roots [83] (need 83) bound=1.62761 (<2) Pratt entries=0 unproved left out=0 -> OK
+certificates/prime/prime_89_root_deep.json: mode=root r=89 beta=44 branches=1 smallest T-count=91 at roots [89] (need 89) bound=1.63036 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+certificates/prime/prime_97_root_deep.json: mode=root r=97 beta=48 branches=1 smallest T-count=98 at roots [97] (need 97) bound=1.63935 (<2) Pratt entries=0 unproved left out=0 -> OK
+   note: r = 1 mod 4; p != r by Lemma P' (condition checked above) or Hughes' Theorem 1
+exit=0 seconds=31 checker_sha256=fd5032a9b60cc506c0d71a2990a756c66cc84b1fdf495dedf42e1ba312fe00fa

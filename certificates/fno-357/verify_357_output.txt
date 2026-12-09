@@ -1,0 +1,2 @@
+P = [3, 5, 7] | roots checked: 1213 | failures: 0
+primes in [13, 10007] without a certificate: 12 [1117, 1297, 1327, 1831, 3307, 4637, 7307, 7547, 8293, 8741, 9103, 9371]

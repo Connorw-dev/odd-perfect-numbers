@@ -1,0 +1,21 @@
+vertices 83602, max 998491973456989919238899, non-primes 0
+edges 301880, bad edges 0
+reachable from roots: 83602 of 83602
+E = 76; A(none) = 1.91969254666; A_min = 1.91740972592 at x = 29
+free prime 3: in S -> 2.876114589 => EXCLUDED
+free prime 5: in S -> 2.396762157, = p -> 2.303631056 => EXCLUDED
+free prime 13: in S -> 2.07719387, = p -> 2.067361204 => EXCLUDED
+free prime 17: in S -> 2.037247834, = p -> 2.032615638 => EXCLUDED
+free prime 19: in S -> 2.023932488 => EXCLUDED
+free prime 31: in S -> 1.981323383 => not excluded
+free prime 37: in S -> 1.970671107, = p -> 1.971576129 => not excluded
+free prime 41: in S -> 1.965344969, = p -> 1.966514316 => not excluded
+free prime 47: in S -> 1.959092546 => not excluded
+free prime 53: in S -> 1.95428299, = p -> 1.955913161 => not excluded
+free prime 59: in S -> 1.950468514 => not excluded
+free prime 61: in S -> 1.949366555, = p -> 1.951162916 => not excluded
+free prime 73: in S -> 1.944040417, = p -> 1.945989705 => not excluded
+free prime 79: in S -> 1.941991902 => not excluded
+free prime 83: in S -> 1.940792771 => not excluded
+free prime 97: in S -> 1.937382744, = p -> 1.939483191 => not excluded
+certificate structure: OK

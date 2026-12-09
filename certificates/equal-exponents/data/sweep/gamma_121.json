@@ -1,0 +1,1 @@
+{"gamma": 121, "beta": 60, "factors": {"11": 2}, "roots": [11], "needs": {"11": 61}, "counts": {"11": 0}, "expansions": 1, "closure_size": 1, "closure_exhausted": true, "seconds": 0.3, "status": "open (chain too short)"}
